@@ -4,7 +4,7 @@
 
 ## 내려받기
 
-**[게임 내려받기 (Windows, 약 315MB)](https://github.com/arremass/pgm-game/releases/latest/download/pgm-game-windows.zip)**
+**[게임 내려받기 (Windows, 약 301MB)](https://github.com/arremass/pgm-game/releases/latest/download/pgm-game-windows.zip)**
 
 1. 내려받은 압축 파일을 모두 푸세요. 압축 파일 안에서는 바로 실행할 수 없습니다.
 2. 폴더 안의 exe 파일을 더블 클릭하세요. 설치는 필요 없습니다.
