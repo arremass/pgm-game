@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>무료 도트 RPG 내려받기</title>
+<meta name="description" content="학교와 던전을 오가는 무료 턴제 도트 RPG. Windows용.">
+<meta property="og:title" content="무료 도트 RPG 내려받기">
+<meta property="og:description" content="학교와 던전을 오가는 무료 턴제 도트 RPG. Windows용.">
+<meta property="og:image" content="https://arremass.github.io/pgm-game/img/share.jpg">
+<meta name="theme-color" content="#1b0d16">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" as="image" href="img/key.webp">
+<style>
+@font-face{font-family:"SUIT";src:url(font/SUIT-SemiBold.woff2) format("woff2");font-weight:400 600;font-display:swap}
+@font-face{font-family:"SUIT";src:url(font/SUIT-ExtraBold.woff2) format("woff2");font-weight:700 900;font-display:swap}
+@font-face{font-family:"Black Han Sans";src:url(font/black-han-sans-400-korean.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Black Han Sans";src:url(font/black-han-sans-400-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F;font-display:swap}
+:root{--ink:#1b0d16;--ink-2:#26121e;--line:#4a2a3b;--chalk:#fbf4ea;--mute:#d3bfc4;--ball:#ffd22e;--ball-hi:#ffe06a;--clay:#ad4c25;--wrap:min(1160px,100% - 40px);--gap:clamp(44px,5vw,64px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--ink);color:var(--chalk);font:500 1.0625rem/1.75 "SUIT",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2{font-family:"Black Han Sans","SUIT",sans-serif;font-weight:400;line-height:1.22}
+h2{font-size:clamp(1.75rem,3.4vw,2.5rem);text-wrap:balance}
+.wrap{width:var(--wrap);margin-inline:auto}
+section{padding-block:var(--gap)}
+:focus-visible{outline:3px solid var(--ball);outline-offset:3px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border-radius:6px;font-weight:800;font-size:1.125rem;text-decoration:none;transition:transform .15s ease-out,background-color .15s ease-out}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-main{background:var(--ball);color:#26140a;box-shadow:0 5px 0 #a97806}
+.btn-main:hover{background:var(--ball-hi);transform:translateY(-2px)}
+.btn-main:active{transform:translateY(3px);box-shadow:0 2px 0 #a97806}
+.btn-sub{border:2px solid rgba(251,244,234,.55);background:rgba(27,13,22,.6)}
+.btn-sub:hover{background:var(--chalk);color:var(--ink)}
+
+.hero{position:relative;min-height:min(88svh,720px);display:flex;align-items:center;padding-block:40px 72px;overflow:hidden;isolation:isolate}
+.hero>picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 22%;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(27,13,22,.94) 0,rgba(27,13,22,.8) 30%,rgba(27,13,22,0) 58%),linear-gradient(0deg,var(--ink) 0,rgba(27,13,22,0) 22%)}
+.hero h1 img{width:min(560px,100%);height:auto;margin-left:-14px}
+.hero p{max-width:25em;margin-top:20px;font-size:1.1875rem;text-shadow:0 1px 8px var(--ink)}
+.acts{display:flex;flex-wrap:wrap;gap:16px;margin-top:28px}
+.hero .spec{max-width:34em;margin-top:20px;font-size:.9375rem;color:var(--mute)}
+
+.film{padding-top:0}
+.film video{width:100%;height:auto;aspect-ratio:16/9;background:#000;border-radius:8px;border:1px solid var(--line)}
+
+.shot{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#000;cursor:zoom-in}
+.shot img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;transition:transform .25s ease-out}
+.shot:hover img{transform:scale(1.025)}
+figcaption{margin-top:10px;font-weight:700}
+.strip{display:grid;grid-template-columns:1fr 1fr;gap:24px 16px}
+.film{padding-bottom:0}
+.film .wrap{margin-top:-24px;position:relative;max-width:1000px}
+
+.get{background:var(--clay);color:#fff}
+.get .box{display:grid;gap:40px}
+.get ol{padding-left:1.3em;margin-top:16px;display:grid;gap:10px}
+.get .btn-main{margin-top:28px}
+.get ul{padding-left:1.2em;display:grid;gap:12px}
+.get small{display:block;margin-top:16px;font-size:1rem}
+footer{padding-block:40px;color:var(--mute);font-size:.9375rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+
+dialog{width:min(1280px,100vw - 24px);max-width:none;max-height:none;margin:auto;padding:0;border:0;background:none;color:var(--chalk)}
+dialog::backdrop{background:rgba(12,5,10,.93)}
+dialog img{width:100%;border-radius:4px;height:auto;max-height:calc(100svh - 120px);object-fit:contain}
+.bar{display:flex;align-items:center;gap:10px;padding:12px 4px 6px}
+.bar p{flex:1;font-weight:700}
+.bar button{min-width:48px;height:48px;padding:0 14px;border:1px solid #8d6d7c;border-radius:6px;background:var(--ink-2);color:inherit;font:800 1rem "SUIT",sans-serif;cursor:pointer}
+.bar button:hover{background:var(--chalk);color:var(--ink)}
+
+@media (min-width:760px){
+ .strip{grid-template-columns:repeat(4,1fr)}
+ .get .box{grid-template-columns:1fr 1.1fr;align-items:center;gap:64px}
+}
+@media (min-width:1024px) and (max-width:1279px){.hero h1 img{width:430px}}
+@media (max-width:1023px){
+ .hero{min-height:0;align-items:flex-end;padding-top:min(74vw,46svh)}
+ .hero>picture img{height:min(112vw,64svh);object-position:56% 0}
+ .hero::after{background:linear-gradient(180deg,rgba(27,13,22,0) 0,rgba(27,13,22,0) min(48vw,28svh),var(--ink) min(106vw,61svh))}
+ .hero h1 img{margin-left:-6px;width:min(400px,100%)}
+}
+@media (min-width:600px) and (max-width:1023px){
+ .hero{padding-top:52vw}
+ .hero>picture img{height:72vw;object-position:50% 0}
+ .hero::after{background:linear-gradient(180deg,rgba(27,13,22,0) 0,rgba(27,13,22,0) 34vw,var(--ink) 71vw)}
+ .hero h1 img{width:460px}
+}
+@media (max-width:759px){
+ .acts .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <picture><img src="img/key.webp" width="1672" height="941" alt="라켓을 어깨에 멘 체육 선생님과 두 학생이 벚꽃 핀 운동장에 서 있다"></picture>
+ <div class="wrap">
+  <h1><img src="img/title.webp" width="1100" height="562" alt="붓글씨로 쓴 게임 제목"></h1>
+  <p>9등급 각성자인 체육 선생님이 라켓 한 자루를 들고 게이트에 들어갑니다. 학교와 던전을 오가는 턴제 도트 RPG입니다.</p>
+  <div class="acts">
+   <a class="btn btn-main" href="https://github.com/arremass/pgm-game/releases/latest/download/pgm-game-windows.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg>무료로 내려받기</a>
+   <a class="btn btn-sub" href="#film"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>영상 보기</a>
+  </div>
+  <p class="spec">Windows 10, 11(64비트), 약 301MB. 설치할 필요가 없습니다.</p>
+ </div>
+</header>
+
+<main>
+<section class="film" id="film">
+ <div class="wrap"><video src="trailer.mp4" poster="img/poster.webp" controls playsinline preload="none" width="1280" height="720" aria-label="33초 게임 소개 영상"></video></div>
+</section>
+
+<section class="peek">
+ <div class="wrap strip">
+   <figure><button class="shot"><img src="img/talk-school.webp" width="1280" height="720" loading="lazy" alt="운동장에서 학생들과 웃으며 이야기하는 장면"></button><figcaption>학교에서 보내는 하루</figcaption></figure>
+   <figure><button class="shot"><img src="img/walk-quarry.webp" width="1280" height="720" loading="lazy" alt="계단과 승강기가 있는 푸른 얼음 채석장"></button><figcaption>직접 걸어 다니는 던전</figcaption></figure>
+   <figure><button class="shot"><img src="img/guard-dragon.webp" width="1280" height="720" loading="lazy" alt="용이 뿜은 불을 방패로 막으려는 순간"></button><figcaption>타이밍에 맞춰 막는 턴제 전투</figcaption></figure>
+   <figure><button class="shot"><img src="img/skill-lightning.webp" width="1280" height="720" loading="lazy" alt="굵은 번개가 로봇 위로 떨어지는 장면"></button><figcaption>동료마다 다른 기술</figcaption></figure>
+ </div>
+</section>
+
+<section class="get" id="down">
+ <div class="wrap box">
+  <div>
+   <h2>내려받아 바로 시작하세요</h2>
+   <ol><li>내려받은 파일의 압축을 풀어 주세요. 압축 파일 안에서는 실행되지 않습니다.</li><li>폴더 안의 exe 파일을 더블 클릭하세요.</li></ol>
+   <a class="btn btn-main" href="https://github.com/arremass/pgm-game/releases/latest/download/pgm-game-windows.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg>Windows용 내려받기</a>
+   <small>약 301MB, 무료. <a href="https://github.com/arremass/pgm-game/releases/latest">이번 버전에서 달라진 점</a></small>
+  </div>
+  <ul>
+   <li>파란 'Windows의 PC 보호' 창이 뜨면 '추가 정보'를 누른 뒤 '실행'을 누르세요. 서명이 없는 게임이라 나오는 창입니다.</li>
+   <li>키보드와 게임패드를 모두 지원합니다. 조작법은 게임 중 F1을 누르면 나옵니다.</li>
+   <li>새 버전을 받아도 저장한 데이터로 이어서 할 수 있습니다.</li>
+  </ul>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap"><p>제작 적정</p><p>그림, 음악, 효과음 제작에 생성형 AI를 사용했습니다. 다른 곳에 다시 올리지 말아 주세요.</p></div></footer>
+
+<dialog id="view" aria-label="스크린샷 크게 보기"><img alt=""><div class="bar"><p></p><button type="button" data-go="-1" aria-label="이전 그림">←</button><button type="button" data-go="1" aria-label="다음 그림">→</button><button type="button" data-close>닫기</button></div></dialog>
+<script>
+const shots=[...document.querySelectorAll('.shot')],view=document.getElementById('view'),pic=view.querySelector('img'),cap=view.querySelector('p');let at=0;
+const show=n=>{at=(n+shots.length)%shots.length;const i=shots[at].querySelector('img');pic.src=i.src;pic.alt=i.alt;cap.textContent=shots[at].closest('figure').querySelector('figcaption').textContent};
+shots.forEach((b,n)=>{b.type='button';b.addEventListener('click',()=>{show(n);view.showModal()})});
+view.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)show(at+ +g.dataset.go);else if(e.target===view||e.target.closest('[data-close]'))view.close()});
+view.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(at-1);if(e.key==='ArrowRight')show(at+1)});
+document.querySelector('a[href="#film"]').addEventListener('click',()=>{document.querySelector('video').play().catch(()=>{})});
+</script>
+</body>
+</html>
