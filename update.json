@@ -1,0 +1,22 @@
+{
+ "windows": {
+  "version": "1.9.0",
+  "tag": "v1.9",
+  "list": "45398326c15a4c02b2f76e034c52ee9c26ddd0b42ca5d7c29e4c22d26f5ff868",
+  "note": [
+   "첫 화면에서 바로 업데이트할 수 있습니다.",
+   "새 버전 자동 확인은 설정에서 끌 수 있습니다."
+  ]
+ },
+ "android": {
+  "version": "1.2.0",
+  "code": 4,
+  "url": "https://github.com/arremass/pgm-game/releases/download/android-v1.2.0/pgm-game-android.apk",
+  "size": 157285390,
+  "sha": "dda60adf8a5021009c75695b83e0b57a7fda0091b173590a01e85277ff52132b",
+  "note": [
+   "첫 화면에서 바로 업데이트할 수 있습니다.",
+   "조이스틱을 조금만 움직여도 달립니다."
+  ]
+ }
+}
